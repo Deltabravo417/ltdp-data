@@ -1,0 +1,329 @@
+{
+ "built": "2026-12-19",
+ "states": {
+  "AK": {
+   "airports": 299,
+   "built": "2026-12-19",
+   "bytes": 157485226,
+   "file": "AK.ltdpimg"
+  },
+  "AL": {
+   "airports": 116,
+   "built": "2026-12-19",
+   "bytes": 26495825,
+   "file": "AL.ltdpimg"
+  },
+  "AR": {
+   "airports": 159,
+   "built": "2026-12-19",
+   "bytes": 26787378,
+   "file": "AR.ltdpimg"
+  },
+  "AZ": {
+   "airports": 110,
+   "built": "2026-12-19",
+   "bytes": 30289988,
+   "file": "AZ.ltdpimg"
+  },
+  "CA": {
+   "airports": 332,
+   "built": "2026-12-19",
+   "bytes": 75818239,
+   "file": "CA.ltdpimg"
+  },
+  "CO": {
+   "airports": 107,
+   "built": "2026-12-19",
+   "bytes": 27909945,
+   "file": "CO.ltdpimg"
+  },
+  "CT": {
+   "airports": 20,
+   "built": "2026-12-19",
+   "bytes": 4645054,
+   "file": "CT.ltdpimg"
+  },
+  "DC": {
+   "airports": 1,
+   "built": "2026-12-19",
+   "bytes": 283751,
+   "file": "DC.ltdpimg"
+  },
+  "DE": {
+   "airports": 12,
+   "built": "2026-12-19",
+   "bytes": 3473225,
+   "file": "DE.ltdpimg"
+  },
+  "FL": {
+   "airports": 211,
+   "built": "2026-12-19",
+   "bytes": 48112331,
+   "file": "FL.ltdpimg"
+  },
+  "GA": {
+   "airports": 156,
+   "built": "2026-12-19",
+   "bytes": 38768886,
+   "file": "GA.ltdpimg"
+  },
+  "HI": {
+   "airports": 21,
+   "built": "2026-12-19",
+   "bytes": 4019568,
+   "file": "HI.ltdpimg"
+  },
+  "IA": {
+   "airports": 155,
+   "built": "2026-12-19",
+   "bytes": 23229983,
+   "file": "IA.ltdpimg"
+  },
+  "ID": {
+   "airports": 143,
+   "built": "2026-12-19",
+   "bytes": 28203384,
+   "file": "ID.ltdpimg"
+  },
+  "IL": {
+   "airports": 152,
+   "built": "2026-12-19",
+   "bytes": 30112409,
+   "file": "IL.ltdpimg"
+  },
+  "IN": {
+   "airports": 135,
+   "built": "2026-12-19",
+   "bytes": 23600290,
+   "file": "IN.ltdpimg"
+  },
+  "KS": {
+   "airports": 251,
+   "built": "2026-12-19",
+   "bytes": 32513744,
+   "file": "KS.ltdpimg"
+  },
+  "KY": {
+   "airports": 82,
+   "built": "2026-12-19",
+   "bytes": 18874194,
+   "file": "KY.ltdpimg"
+  },
+  "LA": {
+   "airports": 118,
+   "built": "2026-12-19",
+   "bytes": 18615291,
+   "file": "LA.ltdpimg"
+  },
+  "MA": {
+   "airports": 43,
+   "built": "2026-12-19",
+   "bytes": 13529009,
+   "file": "MA.ltdpimg"
+  },
+  "MD": {
+   "airports": 53,
+   "built": "2026-12-19",
+   "bytes": 11805360,
+   "file": "MD.ltdpimg"
+  },
+  "ME": {
+   "airports": 62,
+   "built": "2026-12-19",
+   "bytes": 20147007,
+   "file": "ME.ltdpimg"
+  },
+  "MI": {
+   "airports": 244,
+   "built": "2026-12-19",
+   "bytes": 60669484,
+   "file": "MI.ltdpimg"
+  },
+  "MN": {
+   "airports": 178,
+   "built": "2026-12-19",
+   "bytes": 38214421,
+   "file": "MN.ltdpimg"
+  },
+  "MO": {
+   "airports": 227,
+   "built": "2026-12-19",
+   "bytes": 36016777,
+   "file": "MO.ltdpimg"
+  },
+  "MS": {
+   "airports": 125,
+   "built": "2026-12-19",
+   "bytes": 24020716,
+   "file": "MS.ltdpimg"
+  },
+  "MT": {
+   "airports": 151,
+   "built": "2026-12-19",
+   "bytes": 33218496,
+   "file": "MT.ltdpimg"
+  },
+  "NC": {
+   "airports": 158,
+   "built": "2026-12-19",
+   "bytes": 35461713,
+   "file": "NC.ltdpimg"
+  },
+  "ND": {
+   "airports": 128,
+   "built": "2026-12-19",
+   "bytes": 21503586,
+   "file": "ND.ltdpimg"
+  },
+  "NE": {
+   "airports": 119,
+   "built": "2026-12-19",
+   "bytes": 19569981,
+   "file": "NE.ltdpimg"
+  },
+  "NH": {
+   "airports": 23,
+   "built": "2026-12-19",
+   "bytes": 8005904,
+   "file": "NH.ltdpimg"
+  },
+  "NJ": {
+   "airports": 45,
+   "built": "2026-12-19",
+   "bytes": 12646993,
+   "file": "NJ.ltdpimg"
+  },
+  "NM": {
+   "airports": 76,
+   "built": "2026-12-19",
+   "bytes": 20263960,
+   "file": "NM.ltdpimg"
+  },
+  "NV": {
+   "airports": 72,
+   "built": "2026-12-19",
+   "bytes": 16507620,
+   "file": "NV.ltdpimg"
+  },
+  "NY": {
+   "airports": 130,
+   "built": "2026-12-19",
+   "bytes": 37222734,
+   "file": "NY.ltdpimg"
+  },
+  "OH": {
+   "airports": 198,
+   "built": "2026-12-19",
+   "bytes": 41581526,
+   "file": "OH.ltdpimg"
+  },
+  "OK": {
+   "airports": 189,
+   "built": "2026-12-19",
+   "bytes": 28423248,
+   "file": "OK.ltdpimg"
+  },
+  "OR": {
+   "airports": 126,
+   "built": "2026-12-19",
+   "bytes": 27793960,
+   "file": "OR.ltdpimg"
+  },
+  "PA": {
+   "airports": 136,
+   "built": "2026-12-19",
+   "bytes": 32229456,
+   "file": "PA.ltdpimg"
+  },
+  "RI": {
+   "airports": 7,
+   "built": "2026-12-19",
+   "bytes": 2037941,
+   "file": "RI.ltdpimg"
+  },
+  "SC": {
+   "airports": 94,
+   "built": "2026-12-19",
+   "bytes": 21447699,
+   "file": "SC.ltdpimg"
+  },
+  "SD": {
+   "airports": 88,
+   "built": "2026-12-19",
+   "bytes": 16547515,
+   "file": "SD.ltdpimg"
+  },
+  "ST": {
+   "airports": 1,
+   "built": "2026-12-19",
+   "bytes": 144417,
+   "file": "ST.ltdpimg"
+  },
+  "TN": {
+   "airports": 115,
+   "built": "2026-12-19",
+   "bytes": 24167024,
+   "file": "TN.ltdpimg"
+  },
+  "TX": {
+   "airports": 744,
+   "built": "2026-12-19",
+   "bytes": 127215086,
+   "file": "TX.ltdpimg"
+  },
+  "U-A": {
+   "airports": 19,
+   "built": "2026-12-19",
+   "bytes": 4349572,
+   "file": "U-A.ltdpimg"
+  },
+  "UT": {
+   "airports": 67,
+   "built": "2026-12-19",
+   "bytes": 16280470,
+   "file": "UT.ltdpimg"
+  },
+  "VA": {
+   "airports": 111,
+   "built": "2026-12-19",
+   "bytes": 25975844,
+   "file": "VA.ltdpimg"
+  },
+  "VT": {
+   "airports": 19,
+   "built": "2026-12-19",
+   "bytes": 5349984,
+   "file": "VT.ltdpimg"
+  },
+  "WA": {
+   "airports": 159,
+   "built": "2026-12-19",
+   "bytes": 39144390,
+   "file": "WA.ltdpimg"
+  },
+  "WI": {
+   "airports": 178,
+   "built": "2026-12-19",
+   "bytes": 43628544,
+   "file": "WI.ltdpimg"
+  },
+  "WT": {
+   "airports": 1,
+   "built": "2026-12-19",
+   "bytes": 294152,
+   "file": "WT.ltdpimg"
+  },
+  "WV": {
+   "airports": 40,
+   "built": "2026-12-19",
+   "bytes": 9917637,
+   "file": "WV.ltdpimg"
+  },
+  "WY": {
+   "airports": 56,
+   "built": "2026-12-19",
+   "bytes": 14467800,
+   "file": "WY.ltdpimg"
+  }
+ }
+}
