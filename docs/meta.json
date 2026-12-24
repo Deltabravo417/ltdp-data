@@ -1,9 +1,9 @@
 {
- "cycle": "2026-11-26",
- "built": "2026-12-18",
+ "cycle": "2026-12-24",
+ "built": "2026-12-24",
  "src": "FAA NASR 28-day subscription",
- "airports": 12731,
- "runways": 15464,
- "declaredLDA": 2836,
+ "airports": 12721,
+ "runways": 15455,
+ "declaredLDA": 2839,
  "format": 2
 }
