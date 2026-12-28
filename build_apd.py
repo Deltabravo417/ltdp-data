@@ -149,7 +149,13 @@ def main():
     if not force and os.path.exists(path):
         try:
             old = json.load(open(path))
-            if old.get("cycle") == code and old.get("fmt") == FORMAT:
+            try:
+                import pymupdf  # noqa: F401
+                can_fit = os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "apd_georef.py"))
+            except ImportError:
+                can_fit = False
+            # Rebuild if this cycle was published without the LTDP fits but they can be made now.
+            if old.get("cycle") == code and old.get("fmt") == FORMAT and (old.get("geo") or not can_fit):
                 print(f"Already current: diagram index for cycle {code}.")
                 return
         except Exception:
