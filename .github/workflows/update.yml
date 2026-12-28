@@ -15,7 +15,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -26,6 +26,12 @@ jobs:
       - name: Build runway file from FAA NASR data
         run: python build_nasr.py docs
 
+      - name: Build FAA airport diagram index and LTDP overlay fits
+        continue-on-error: true      # a problem here must never hold up the runway data
+        run: |
+          python -m pip install --quiet pymupdf
+          python build_apd.py docs
+
       - name: Publish if the data changed
         run: |
           if [ -n "$(git status --porcelain docs)" ]; then
@@ -33,7 +39,7 @@ jobs:
             git config user.name "ltdp-data-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add docs
-            git commit -m "Runway data for FAA cycle ${CYCLE}"
+            git commit -m "FAA data for cycle ${CYCLE}"
             git push
           else
             echo "No change."
