@@ -1,0 +1,930 @@
+21D	fitted	ok
+2R2	fitted	ok
+3T5	fitted	ok
+42J	fitted	ok
+5B2	fitted	ok
+5B6	fitted	ok
+5C1	fitted	ok
+8D4	fitted	ok
+9G6	fitted	ok
+E06	fitted	ok
+E26	fitted	ok
+F45	not used	runway end off by 1465 ft
+K59	fitted	ok
+KABE	fitted	ok
+KABI	fitted	ok
+KABQ	fitted	ok
+KABR	fitted	ok
+KABY	fitted	ok
+KACK	fitted	ok
+KACT	fitted	ok
+KACV	not used	runway end off by 1759 ft
+KACY	fitted	ok
+KADM	fitted	ok
+KADS	fitted	ok
+KADW	not used	runway end off by 1087 ft
+KAEG	fitted	ok
+KAEX	fitted	ok
+KAFW	fitted	ok
+KAGC	fitted	ok
+KAGS	fitted	ok
+KAHN	fitted	ok
+KAIA	fitted	ok
+KAID	fitted	ok
+KAIZ	fitted	ok
+KAKR	fitted	ok
+KALB	fitted	ok
+KALN	fitted	ok
+KALO	fitted	ok
+KALS	fitted	ok
+KALW	fitted	ok
+KAMA	fitted	ok
+KANE	fitted	ok
+KAPA	fitted	ok
+KAPC	fitted	ok
+KAPF	not used	runway end off by 1865 ft
+KAPN	fitted	ok
+KAPS	fitted	ok
+KARA	not used	runway end off by 1479 ft
+KARB	not used	runway end off by 1242 ft
+KARG	fitted	ok
+KARR	not used	runway end off by 2940 ft
+KART	fitted	ok
+KASE	fitted	ok
+KASG	fitted	ok
+KASH	fitted	ok
+KATL	fitted	ok
+KATW	fitted	ok
+KATY	fitted	ok
+KAUG	fitted	ok
+KAUO	fitted	ok
+KAUS	fitted	ok
+KAVL	fitted	ok
+KAVP	fitted	ok
+KAWO	fitted	ok
+KAYX	fitted	ok
+KAZO	fitted	ok
+KBAB	fitted	ok
+KBAD	fitted	ok
+KBAF	fitted	ok
+KBAK	fitted	ok
+KBAM	fitted	ok
+KBAZ	fitted	ok
+KBBG	fitted	ok
+KBCT	fitted	ok
+KBDL	fitted	ok
+KBDR	fitted	ok
+KBEC	fitted	ok
+KBED	fitted	ok
+KBFF	fitted	ok
+KBFI	fitted	ok
+KBFL	fitted	ok
+KBFM	fitted	ok
+KBFR	fitted	ok
+KBGM	fitted	ok
+KBGR	fitted	ok
+KBHM	fitted	ok
+KBIF	not used	no fit
+KBIH	fitted	ok
+KBIL	fitted	ok
+KBIS	fitted	ok
+KBIX	fitted	ok
+KBJC	fitted	ok
+KBJI	fitted	ok
+KBKF	fitted	ok
+KBKL	fitted	ok
+KBKT	fitted	ok
+KBKV	fitted	ok
+KBKX	fitted	ok
+KBLI	fitted	ok
+KBLV	fitted	ok
+KBMG	fitted	ok
+KBMI	fitted	ok
+KBNA	fitted	ok
+KBOI	fitted	ok
+KBOS	fitted	ok
+KBOW	fitted	ok
+KBPT	fitted	ok
+KBQK	fitted	ok
+KBRD	fitted	ok
+KBRL	fitted	ok
+KBRO	fitted	ok
+KBTL	fitted	ok
+KBTM	fitted	ok
+KBTR	fitted	ok
+KBTV	fitted	ok
+KBUF	fitted	ok
+KBUR	fitted	ok
+KBVI	fitted	ok
+KBVU	fitted	ok
+KBVX	fitted	ok
+KBVY	fitted	ok
+KBWI	fitted	ok
+KBZN	not used	runway end off by 580 ft
+KCAE	fitted	ok
+KCAK	fitted	ok
+KCBF	fitted	ok
+KCBK	not used	runway end off by 2188 ft
+KCBM	fitted	ok
+KCCR	fitted	ok
+KCDC	fitted	ok
+KCDW	fitted	ok
+KCEF	fitted	ok
+KCEZ	fitted	ok
+KCFJ	fitted	ok
+KCFO	fitted	ok
+KCGF	fitted	ok
+KCGI	fitted	ok
+KCHA	fitted	ok
+KCHD	fitted	ok
+KCHO	fitted	ok
+KCHS	fitted	ok
+KCIC	fitted	ok
+KCID	fitted	ok
+KCIU	fitted	ok
+KCKB	fitted	ok
+KCLE	fitted	ok
+KCLL	fitted	ok
+KCLT	fitted	ok
+KCMA	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KCMH	fitted	ok
+KCMI	fitted	ok
+KCMX	fitted	ok
+KCMY	fitted	ok
+KCNM	fitted	ok
+KCNO	fitted	ok
+KCNW	fitted	ok
+KCOE	fitted	ok
+KCOF	fitted	ok
+KCON	fitted	ok
+KCOS	fitted	ok
+KCOU	fitted	ok
+KCPR	fitted	ok
+KCPS	fitted	ok
+KCRE	fitted	ok
+KCRG	fitted	ok
+KCRP	fitted	ok
+KCRQ	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KCRW	fitted	ok
+KCSG	fitted	ok
+KCSM	fitted	ok
+KCTJ	fitted	ok
+KCVG	fitted	ok
+KCVN	not used	runway end off by 1567 ft
+KCVS	fitted	ok
+KCWA	fitted	ok
+KCWF	fitted	ok
+KCWI	fitted	ok
+KCXO	fitted	ok
+KCXP	fitted	ok
+KCXY	fitted	ok
+KCYS	fitted	ok
+KDAA	fitted	ok
+KDAB	fitted	ok
+KDAG	fitted	ok
+KDAL	fitted	ok
+KDAY	fitted	ok
+KDBQ	fitted	ok
+KDCA	fitted	ok
+KDCU	fitted	ok
+KDDC	fitted	ok
+KDEC	fitted	ok
+KDEN	fitted	ok
+KDET	fitted	ok
+KDFW	fitted	ok
+KDHN	fitted	ok
+KDIK	fitted	ok
+KDJT	fitted	ok
+KDKK	fitted	ok
+KDLF	fitted	ok
+KDLH	fitted	ok
+KDMA	fitted	ok
+KDOV	fitted	ok
+KDPA	fitted	ok
+KDPG	fitted	ok
+KDRO	fitted	ok
+KDSM	fitted	ok
+KDTN	fitted	ok
+KDTO	fitted	ok
+KDTS	fitted	ok
+KDTW	fitted	ok
+KDVL	fitted	ok
+KDVN	fitted	ok
+KDVT	fitted	ok
+KDWH	not used	runway end off by 861 ft
+KDXR	not used	runway end off by 1430 ft
+KDYS	not used	runway end off by 1313 ft
+KEAR	fitted	ok
+KEAT	fitted	ok
+KEAU	fitted	ok
+KECG	not used	runway end off by 8665 ft
+KECP	fitted	ok
+KEDC	not used	runway end off by 2484 ft
+KEDW	fitted	ok
+KEEN	fitted	ok
+KEFD	fitted	ok
+KEGE	fitted	ok
+KEGI	fitted	ok
+KEKM	not used	runway end off by 2333 ft
+KEKO	fitted	ok
+KELM	not used	runway end off by 1628 ft
+KELP	fitted	ok
+KELY	fitted	ok
+KEMT	fitted	ok
+KEND	fitted	ok
+KENV	fitted	ok
+KENW	fitted	ok
+KEOD	fitted	ok
+KERI	fitted	ok
+KESC	fitted	ok
+KESN	fitted	ok
+KEUG	fitted	ok
+KEVB	fitted	ok
+KEVV	fitted	ok
+KEWB	fitted	ok
+KEWN	fitted	ok
+KEWR	fitted	ok
+KEXX	fitted	ok
+KEYE	fitted	ok
+KEYW	fitted	ok
+KEZM	fitted	ok
+KFAF	fitted	ok
+KFAR	fitted	ok
+KFAT	fitted	ok
+KFAY	fitted	ok
+KFBG	fitted	ok
+KFCH	fitted	ok
+KFCM	fitted	ok
+KFDK	fitted	ok
+KFFO	fitted	ok
+KFFZ	fitted	ok
+KFHB	fitted	ok
+KFHU	fitted	ok
+KFIN	not used	runway end off by 1677 ft
+KFLG	fitted	ok
+KFLL	fitted	ok
+KFLO	fitted	ok
+KFLX	not used	runway end off by 2600 ft
+KFMH	fitted	ok
+KFMN	fitted	ok
+KFMY	fitted	ok
+KFNL	fitted	ok
+KFNT	fitted	ok
+KFOD	fitted	ok
+KFOE	fitted	ok
+KFOK	fitted	ok
+KFPR	fitted	ok
+KFRG	fitted	ok
+KFSD	fitted	ok
+KFSM	fitted	ok
+KFSO	fitted	ok
+KFTK	not used	runway end off by 1330 ft
+KFTW	fitted	ok
+KFTY	fitted	ok
+KFUL	fitted	ok
+KFWA	fitted	ok
+KFWS	not used	runway end off by 1413 ft
+KFXE	fitted	ok
+KFYV	fitted	ok
+KFZY	fitted	ok
+KGAD	fitted	ok
+KGBD	fitted	ok
+KGCC	fitted	ok
+KGCD	fitted	ok
+KGCK	fitted	ok
+KGCN	fitted	ok
+KGDJ	fitted	ok
+KGDV	fitted	ok
+KGEG	fitted	ok
+KGEU	fitted	ok
+KGEV	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KGFK	fitted	ok
+KGFL	fitted	ok
+KGGG	fitted	ok
+KGGW	fitted	ok
+KGIF	fitted	ok
+KGJT	fitted	ok
+KGKY	fitted	ok
+KGLD	not used	runway end off by 1370 ft
+KGLE	fitted	ok
+KGLH	fitted	ok
+KGLS	fitted	ok
+KGMU	fitted	ok
+KGNT	fitted	ok
+KGNV	fitted	ok
+KGOK	fitted	ok
+KGON	fitted	ok
+KGOO	fitted	ok
+KGOV	fitted	ok
+KGPI	fitted	ok
+KGPM	fitted	ok
+KGPT	fitted	ok
+KGRB	fitted	ok
+KGRF	fitted	ok
+KGRI	fitted	ok
+KGRK	fitted	ok
+KGRR	fitted	ok
+KGSB	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KGSO	fitted	ok
+KGSP	fitted	ok
+KGTB	fitted	ok
+KGTF	fitted	ok
+KGTR	fitted	ok
+KGTU	fitted	ok
+KGUC	not used	runway end off by 1989 ft
+KGUR	fitted	ok
+KGUS	fitted	ok
+KGVT	fitted	ok
+KGWO	fitted	ok
+KGXY	fitted	ok
+KGYH	fitted	ok
+KGYI	fitted	ok
+KGYR	fitted	ok
+KGYY	fitted	ok
+KHDC	fitted	ok
+KHEF	fitted	ok
+KHFD	not used	runway end off by 1748 ft
+KHFF	not used	runway end off by 253 ft
+KHFY	fitted	ok
+KHGR	fitted	ok
+KHHR	fitted	ok
+KHIB	fitted	ok
+KHIF	fitted	ok
+KHIO	fitted	ok
+KHKS	fitted	ok
+KHKY	fitted	ok
+KHLG	fitted	ok
+KHLN	not used	runway end off by 1297 ft
+KHLR	not used	not in the runway data
+KHMN	not used	runway end off by 121 ft
+KHMT	fitted	ok
+KHNB	fitted	ok
+KHND	fitted	ok
+KHOB	fitted	ok
+KHON	fitted	ok
+KHOP	fitted	ok
+KHOU	fitted	ok
+KHPN	fitted	ok
+KHQZ	fitted	ok
+KHRL	fitted	ok
+KHRO	fitted	ok
+KHRT	fitted	ok
+KHSA	fitted	ok
+KHST	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KHSV	fitted	ok
+KHTH	not used	runway end off by 2138 ft
+KHTS	fitted	ok
+KHUA	fitted	ok
+KHUF	fitted	ok
+KHUL	fitted	ok
+KHUM	not used	runway end off by 1922 ft
+KHUT	fitted	ok
+KHVN	fitted	ok
+KHVR	fitted	ok
+KHWD	not used	runway end off by 516 ft
+KHWO	fitted	ok
+KHWV	fitted	ok
+KHXD	fitted	ok
+KHYA	fitted	ok
+KHYI	fitted	ok
+KHYS	fitted	ok
+KIAB	fitted	ok
+KIAD	fitted	ok
+KIAG	fitted	ok
+KIAH	not used	runway end off by 85 ft
+KICT	fitted	ok
+KIDA	fitted	ok
+KIDP	fitted	ok
+KIFP	fitted	ok
+KIGM	fitted	ok
+KIGQ	fitted	ok
+KIKV	fitted	ok
+KILG	fitted	ok
+KILM	fitted	ok
+KILN	not used	runway end off by 2594 ft
+KIMT	fitted	ok
+KIND	fitted	ok
+KINL	fitted	ok
+KINT	not used	runway end off by 4544 ft
+KIPL	fitted	ok
+KIPT	fitted	ok
+KIRK	not used	runway end off by 1101 ft
+KISM	fitted	ok
+KISO	fitted	ok
+KISP	fitted	ok
+KITH	not used	runway end off by 2029 ft
+KIWA	fitted	ok
+KIXD	fitted	ok
+KIZG	fitted	ok
+KJAC	fitted	ok
+KJAN	fitted	ok
+KJAX	fitted	ok
+KJEF	fitted	ok
+KJFK	not used	runway end off by 116 ft
+KJHW	fitted	ok
+KJKA	fitted	ok
+KJLN	fitted	ok
+KJMS	fitted	ok
+KJNX	fitted	ok
+KJQF	fitted	ok
+KJST	fitted	ok
+KJVL	fitted	ok
+KJWN	fitted	ok
+KJXN	fitted	ok
+KJYM	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KJYO	fitted	ok
+KLAF	fitted	ok
+KLAL	not used	runway end off by 1480 ft
+KLAN	fitted	ok
+KLAR	not used	no fit
+KLAS	fitted	ok
+KLAW	fitted	ok
+KLAX	fitted	ok
+KLBB	fitted	ok
+KLBE	fitted	ok
+KLBF	fitted	ok
+KLBL	fitted	ok
+KLCH	fitted	ok
+KLCK	fitted	ok
+KLCQ	fitted	ok
+KLEB	fitted	ok
+KLEE	fitted	ok
+KLEW	fitted	ok
+KLEX	fitted	ok
+KLFI	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KLFT	fitted	ok
+KLGA	fitted	ok
+KLGB	fitted	ok
+KLGF	not used	runway end off by 81 ft
+KLGU	fitted	ok
+KLHW	not used	runway end off by 1975 ft
+KLIT	fitted	ok
+KLKP	fitted	ok
+KLMT	fitted	ok
+KLNA	fitted	ok
+KLNK	fitted	ok
+KLNS	fitted	ok
+KLOL	fitted	ok
+KLOT	fitted	ok
+KLOU	fitted	ok
+KLRD	fitted	ok
+KLRF	fitted	ok
+KLRU	fitted	ok
+KLSE	fitted	ok
+KLSF	fitted	ok
+KLSV	fitted	ok
+KLTS	fitted	ok
+KLUF	not used	no fit
+KLUK	fitted	ok
+KLUM	fitted	ok
+KLVJ	fitted	ok
+KLVK	fitted	ok
+KLWB	fitted	ok
+KLWC	fitted	ok
+KLWM	fitted	ok
+KLWS	fitted	ok
+KLXT	fitted	ok
+KLYH	fitted	ok
+KLZU	fitted	ok
+KMAF	fitted	ok
+KMBL	fitted	ok
+KMBS	fitted	ok
+KMCC	fitted	ok
+KMCF	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KMCI	fitted	ok
+KMCK	not used	runway end off by 1801 ft
+KMCN	fitted	ok
+KMCO	fitted	ok
+KMCW	fitted	ok
+KMDH	fitted	ok
+KMDS	not used	runway end off by 2002 ft
+KMDT	fitted	ok
+KMDW	fitted	ok
+KMEI	fitted	ok
+KMEM	fitted	ok
+KMER	fitted	ok
+KMEV	not used	runway end off by 1613 ft
+KMEZ	fitted	ok
+KMFD	fitted	ok
+KMFE	fitted	ok
+KMFR	fitted	ok
+KMGE	not used	runway end off by 417 ft
+KMGG	fitted	ok
+KMGJ	fitted	ok
+KMGM	fitted	ok
+KMGW	fitted	ok
+KMHK	fitted	ok
+KMHR	fitted	ok
+KMHT	fitted	ok
+KMHV	fitted	ok
+KMIA	not used	runway end off by 85 ft
+KMIB	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KMIC	not used	runway end off by 393 ft
+KMIE	fitted	ok
+KMKC	fitted	ok
+KMKE	fitted	ok
+KMKG	fitted	ok
+KMKL	fitted	ok
+KMKT	fitted	ok
+KMLB	fitted	ok
+KMLI	fitted	ok
+KMLJ	fitted	ok
+KMLS	fitted	ok
+KMLU	fitted	ok
+KMMT	fitted	ok
+KMMU	fitted	ok
+KMNM	fitted	ok
+KMOB	fitted	ok
+KMOD	fitted	ok
+KMOT	fitted	ok
+KMQI	fitted	ok
+KMQJ	fitted	ok
+KMQY	fitted	ok
+KMRB	fitted	ok
+KMRY	fitted	ok
+KMSN	fitted	ok
+KMSO	not used	runway end off by 2650 ft
+KMSP	fitted	ok
+KMSY	fitted	ok
+KMTC	not used	no fit
+KMTH	fitted	ok
+KMTJ	fitted	ok
+KMTN	fitted	ok
+KMTO	not used	runway end off by 787 ft
+KMUI	not used	not in the runway data
+KMUO	fitted	ok
+KMVL	fitted	ok
+KMVN	fitted	ok
+KMVY	fitted	ok
+KMWA	not used	runway end off by 97 ft
+KMWC	not used	runway end off by 623 ft
+KMWH	fitted	ok
+KMWK	fitted	ok
+KMXF	not used	runway end off by 268 ft
+KMYF	fitted	ok
+KMYL	fitted	ok
+KMYR	fitted	ok
+KMYV	fitted	ok
+KNBC	fitted	ok
+KNBG	fitted	ok
+KNCA	fitted	ok
+KNDZ	fitted	ok
+KNEL	fitted	ok
+KNEW	fitted	ok
+KNFG	not used	no fit
+KNFL	fitted	ok
+KNFW	fitted	ok
+KNGP	fitted	ok
+KNGU	not used	scale 296.82 ft/pt
+KNHK	fitted	ok
+KNHU	fitted	ok
+KNID	fitted	ok
+KNIP	not used	runway end off by 3808 ft
+KNJK	fitted	ok
+KNKT	fitted	ok
+KNKX	fitted	ok
+KNLC	fitted	ok
+KNMM	fitted	ok
+KNOG	fitted	ok
+KNPA	fitted	ok
+KNQA	fitted	ok
+KNQI	fitted	ok
+KNQX	fitted	ok
+KNRB	fitted	ok
+KNRS	not used	runway end off by 1937 ft
+KNSE	fitted	ok
+KNSI	fitted	ok
+KNTD	fitted	ok
+KNTU	fitted	ok
+KNUC	fitted	ok
+KNUQ	fitted	ok
+KNUW	fitted	ok
+KNYG	not used	no fit
+KNYL	fitted	ok
+KNZY	fitted	ok
+KOAJ	fitted	ok
+KOAK	fitted	ok
+KOAR	fitted	ok
+KOCF	fitted	ok
+KOFF	fitted	ok
+KOFK	fitted	ok
+KOGD	fitted	ok
+KOGS	fitted	ok
+KOJC	fitted	ok
+KOKC	fitted	ok
+KOLF	fitted	ok
+KOLM	fitted	ok
+KOLV	fitted	ok
+KOMA	fitted	ok
+KOMN	fitted	ok
+KONT	fitted	ok
+KOPF	fitted	ok
+KOQU	fitted	ok
+KORD	fitted	ok
+KORF	fitted	ok
+KORH	not used	runway end off by 268 ft
+KORK	fitted	ok
+KORL	fitted	ok
+KOSH	not used	runway end off by 104 ft
+KOSU	fitted	ok
+KOTH	fitted	ok
+KOTM	fitted	ok
+KOUN	fitted	ok
+KOWB	not used	no fit
+KOWD	fitted	ok
+KOXC	fitted	ok
+KOXR	fitted	ok
+KOZR	fitted	ok
+KPAE	fitted	ok
+KPAH	fitted	ok
+KPAM	fitted	ok
+KPAO	fitted	ok
+KPBG	fitted	ok
+KPDK	fitted	ok
+KPDT	fitted	ok
+KPDX	fitted	ok
+KPGD	fitted	ok
+KPGV	fitted	ok
+KPHF	fitted	ok
+KPHL	fitted	ok
+KPHX	fitted	ok
+KPIA	fitted	ok
+KPIE	fitted	ok
+KPIH	fitted	ok
+KPIR	fitted	ok
+KPIT	not used	runway end off by 102 ft
+KPKB	fitted	ok
+KPLN	fitted	ok
+KPMD	not used	runway end off by 5298 ft
+KPMP	fitted	ok
+KPNE	fitted	ok
+KPNS	fitted	ok
+KPOB	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KPOC	fitted	ok
+KPOE	fitted	ok
+KPOU	not used	runway end off by 1125 ft
+KPQL	fitted	ok
+KPRB	fitted	ok
+KPRC	fitted	ok
+KPRX	fitted	ok
+KPSC	fitted	ok
+KPSM	fitted	ok
+KPSP	fitted	ok
+KPTK	fitted	ok
+KPUB	fitted	ok
+KPUW	fitted	ok
+KPVD	fitted	ok
+KPVU	fitted	ok
+KPWA	fitted	ok
+KPWK	fitted	ok
+KPWM	fitted	ok
+KRAL	fitted	ok
+KRAP	fitted	ok
+KRBD	fitted	ok
+KRBW	fitted	ok
+KRCA	fitted	ok
+KRCE	fitted	ok
+KRDD	fitted	ok
+KRDG	fitted	ok
+KRDM	fitted	ok
+KRDR	fitted	ok
+KRDU	not used	runway end off by 158 ft
+KRFD	fitted	ok
+KRGA	fitted	ok
+KRHI	fitted	ok
+KRHV	fitted	ok
+KRIC	fitted	ok
+KRIV	fitted	ok
+KRIW	fitted	ok
+KRKS	fitted	ok
+KRME	fitted	ok
+KRMG	fitted	ok
+KRND	fitted	ok
+KRNM	not used	scale 169.89 ft/pt
+KRNO	fitted	ok
+KRNT	fitted	ok
+KROA	fitted	ok
+KROC	fitted	ok
+KROG	fitted	ok
+KROW	fitted	ok
+KRST	fitted	ok
+KRSW	fitted	ok
+KRTS	fitted	ok
+KRUQ	fitted	ok
+KRUT	fitted	ok
+KRVS	fitted	ok
+KRYN	fitted	ok
+KRYY	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KSAC	fitted	ok
+KSAD	fitted	ok
+KSAF	fitted	ok
+KSAN	not used	no fit
+KSAT	fitted	ok
+KSAV	fitted	ok
+KSAW	fitted	ok
+KSBA	fitted	ok
+KSBD	fitted	ok
+KSBM	fitted	ok
+KSBN	not used	runway end off by 2576 ft
+KSBP	fitted	ok
+KSBY	fitted	ok
+KSCH	fitted	ok
+KSCK	fitted	ok
+KSDF	fitted	ok
+KSDL	fitted	ok
+KSDM	fitted	ok
+KSDY	fitted	ok
+KSEA	fitted	ok
+KSEE	fitted	ok
+KSEM	fitted	ok
+KSEP	fitted	ok
+KSFB	fitted	ok
+KSFF	fitted	ok
+KSFM	fitted	ok
+KSFO	fitted	ok
+KSGF	fitted	ok
+KSGH	fitted	ok
+KSGJ	fitted	ok
+KSGR	fitted	ok
+KSGS	fitted	ok
+KSGU	fitted	ok
+KSHD	fitted	ok
+KSHR	fitted	ok
+KSHV	fitted	ok
+KSJC	fitted	ok
+KSJT	fitted	ok
+KSKA	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KSKF	fitted	ok
+KSKX	fitted	ok
+KSLC	not used	runway end off by 1884 ft
+KSLE	fitted	ok
+KSLG	fitted	ok
+KSLI	not used	turned -86.17 deg
+KSLK	fitted	ok
+KSLN	fitted	ok
+KSMF	fitted	ok
+KSMO	fitted	ok
+KSMX	fitted	ok
+KSNA	fitted	ok
+KSNS	fitted	ok
+KSPF	not used	runway end off by 3392 ft
+KSPG	fitted	ok
+KSPI	fitted	ok
+KSPK	fitted	ok
+KSPS	fitted	ok
+KSQL	fitted	ok
+KSRQ	fitted	ok
+KSSC	fitted	ok
+KSSF	fitted	ok
+KSTC	fitted	ok
+KSTJ	fitted	ok
+KSTL	fitted	ok
+KSTP	fitted	ok
+KSTS	fitted	ok
+KSUA	fitted	ok
+KSUN	fitted	ok
+KSUS	fitted	ok
+KSUU	fitted	ok
+KSUX	fitted	ok
+KSVC	not used	runway end off by 5544 ft
+KSVN	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KSWF	fitted	ok
+KSWO	fitted	ok
+KSYR	fitted	ok
+KSZL	fitted	ok
+KTBN	fitted	ok
+KTCL	fitted	ok
+KTCM	fitted	ok
+KTEB	fitted	ok
+KTEX	fitted	ok
+KTFP	fitted	ok
+KTHV	fitted	ok
+KTIK	fitted	ok
+KTIW	fitted	ok
+KTIX	fitted	ok
+KTKI	fitted	ok
+KTLH	fitted	ok
+KTMB	fitted	ok
+KTME	fitted	ok
+KTNP	fitted	ok
+KTNX	fitted	ok
+KTOA	fitted	ok
+KTOI	fitted	ok
+KTOL	fitted	ok
+KTOP	fitted	ok
+KTPA	fitted	ok
+KTPH	fitted	ok
+KTQE	fitted	ok
+KTRI	fitted	ok
+KTRK	fitted	ok
+KTTD	fitted	ok
+KTTN	fitted	ok
+KTUL	fitted	ok
+KTUP	fitted	ok
+KTUS	fitted	ok
+KTVC	fitted	ok
+KTVF	fitted	ok
+KTVL	fitted	ok
+KTWF	fitted	ok
+KTXK	fitted	ok
+KTYQ	fitted	ok
+KTYR	fitted	ok
+KTYS	fitted	ok
+KTZR	fitted	ok
+KUAO	fitted	ok
+KUES	fitted	ok
+KUGN	fitted	ok
+KUIN	fitted	ok
+KUMP	fitted	ok
+KUNV	fitted	ok
+KVAD	fitted	ok
+KVBG	fitted	ok
+KVBT	not used	runway end off by 1086 ft
+KVCT	fitted	ok
+KVCV	fitted	ok
+KVDF	fitted	ok
+KVEL	fitted	ok
+KVGT	fitted	ok
+KVLD	fitted	ok
+KVNC	fitted	ok
+KVNY	fitted	ok
+KVOK	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+KVPC	fitted	ok
+KVPS	fitted	ok
+KVPZ	fitted	ok
+KVQQ	fitted	ok
+KVRB	fitted	ok
+KVUJ	fitted	ok
+KWAL	fitted	ok
+KWDG	fitted	ok
+KWHP	fitted	ok
+KWJF	fitted	ok
+KWMC	fitted	ok
+KWRB	fitted	ok
+KWRI	fitted	ok
+KWRL	not used	runway end off by 3508 ft
+KWVI	fitted	ok
+KXNA	fitted	ok
+KXNO	fitted	ok
+KXWA	fitted	ok
+KYIP	fitted	ok
+KYKM	fitted	ok
+KYNG	fitted	ok
+NSTU	fitted	ok
+PAAQ	not used	runway end off by 1640 ft
+PABE	not used	runway end off by 2228 ft
+PABI	not used	runway end off by 3896 ft
+PACD	fitted	ok
+PACV	fitted	ok
+PACZ	not used	no fit
+PADK	fitted	ok
+PADQ	fitted	ok
+PAED	not used	runway end off by 5468 ft
+PAEH	not used	no fit
+PAEI	not used	scale 234.73 ft/pt
+PAEN	not used	runway end off by 2822 ft
+PAFA	not used	runway end off by 2382 ft
+PAFB	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+PAFR	fitted	ok
+PAGA	not used	runway end off by 1592 ft
+PAHO	fitted	ok
+PAIM	not used	no fit
+PAJN	not used	runway end off by 856 ft
+PAKN	fitted	ok
+PAKT	fitted	ok
+PALH	not used	no fit
+PALU	not used	no fit
+PAMR	not used	runway end off by 1315 ft
+PANC	fitted	ok
+PAOM	fitted	ok
+PAPG	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+PASD	fitted	ok
+PASI	fitted	ok
+PASV	not used	no fit
+PASY	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+PATC	not used	no fit
+PATL	not used	no fit
+PAYA	fitted	ok
+PGSN	fitted	ok
+PGUA	fitted	ok
+PGUM	fitted	ok
+PHBK	fitted	ok
+PHJR	fitted	ok
+PHKO	fitted	ok
+PHLI	fitted	ok
+PHMK	fitted	ok
+PHNG	fitted	ok
+PHNL	not used	runway end off by 3094 ft
+PHOG	fitted	ok
+PHTO	fitted	ok
+PKWA	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+PTRO	fitted	ok
+PWAK	not used	one runway on a turned chart, and its numbers weren't found to confirm the ends
+S50	fitted	ok
+TIST	fitted	ok
+TISX	fitted	ok
+TJBQ	fitted	ok
+TJIG	fitted	ok
+TJMZ	fitted	ok
+TJPS	fitted	ok
+TJSJ	fitted	ok
