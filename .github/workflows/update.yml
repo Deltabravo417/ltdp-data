@@ -32,6 +32,10 @@ jobs:
           python -m pip install --quiet pymupdf numpy
           python build_apd.py docs
 
+      - name: Build taxiway labels and outlines
+        continue-on-error: true      # a problem here must never hold up the runway data
+        run: python build_taxi.py docs
+
       - name: Publish if the data changed
         run: |
           if [ -n "$(git status --porcelain docs)" ]; then
